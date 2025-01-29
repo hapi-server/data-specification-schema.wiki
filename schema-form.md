@@ -15,13 +15,13 @@ pros:
 * avoids unnecessary repeats of checks in each schema
 
 cons:
-* schemas cannot be used to interactively check HAPI responses in IntelliJ or VSCode
+* schemas cannot be used to interactively check HAPI responses in IntelliJ or VSCode or https://www.jsonschemavalidator.net/
 * undocumented JSON form used within the schema exists.
 
 **Option 2, always use the separate**
 
 pros:
-* schemas can be immediately used with JSON responses
+* schemas can be immediately used with JSON responses, and one can interactively check HAPI responses in IntelliJ or VSCode or https://www.jsonschemavalidator.net/
 * JSON responses from any server can contain schema reference, asserting base level of syntax is followed.
 * smaller JSON schemas are more easily modified since you don't need to scroll past catalog schema to modify info schema.
 
