@@ -16,7 +16,7 @@ pros:
 
 cons:
 * schemas cannot be used to interactively check HAPI responses in IntelliJ or VSCode or https://www.jsonschemavalidator.net/
-* undocumented JSON form used within the schema exists.
+* undocumented JSON form used within the Validator exists.
 
 **Option 2, always use the separate**
 
