@@ -38,3 +38,6 @@ cons:
 * always dangerous to have multiple copies of the same information which must be kept in sync.
 * need to identify and document procedure for modifying 
 * Jython combine and separate scripts should be ported to Python.
+
+Notes:
+Bob mentioned OpenAPI is expecting one JSON schema.
