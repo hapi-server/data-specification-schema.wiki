@@ -2,7 +2,7 @@ Links from Baptiste and Elsa as of 2025-12-09:
 * https://www.w3.org/TR/owl-ref/#Class
 * https://support.datacite.org/docs/connecting-to-works
 * https://www.w3.org/TR/2013/REC-prov-o-20130430/#starting-points-figure
-
+* https://www.ivoa.net/rdf/refframe/2022-02-22/refframe.html
 
 References as suggested by AI for learning about semantic concepts, dictionaries and ontologies:
 * RDF 1.1 Primer (tutorial-level intro)
